@@ -1,0 +1,239 @@
+/* Color Palette */
+:root {
+    --primary-green: #3B7A57;
+    --secondary-brown: #8B5E3C;
+    --light-green: #A7C957;
+    --beige: #F5F5DC; /* Corrected from black to beige */
+    --dark-brown-text: #4A3228;
+}
+
+/* Form Styles */
+form {
+    background-color: var(--beige); /* Beige background for a soft, organic feel */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--dark-brown-text); /* Dark Brown Text */
+    margin-bottom: 8px;
+    display: block;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+button[type="submit"] {
+    background-color: var(--primary-green); /* Primary Green for button */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--light-green); /* Light Green for hover effect */
+}
+
+button[type="submit"]:active {
+    background-color: var(--secondary-brown); /* Secondary Brown for active state */
+}
+
+button[type="submit"]:focus {
+    outline: none;
+}
+
+/* Dashboard Layout */
+.dashboard {
+    display: flex;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 250px;
+    background-color: var(--beige); /* Beige background for sidebar */
+    color: black;
+    padding: 20px;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.sidebar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Styling */
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+/* Header Styling */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--beige); /* Beige header background */
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.header button {
+    background-color: #dc3545; /* Red button for logout */
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Card Layout */
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 30px;
+    color: #333;
+}
+
+/* Section Titles */
+section h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #A7C957; /* Light Green for section titles */
+    margin-bottom: 20px;
+}
+
+/* Leave and Task Overview */
+.leave-details,
+.task-overview {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.leave-card,
+.task-card {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.leave-card h3,
+.task-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.leave-card p,
+.task-card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Leave Card Colors */
+.leave-card.approved {
+    background-color: #28a745; /* Green for approved leaves */
+    color: white;
+}
+
+.leave-card.rejected {
+    background-color: #dc3545; /* Red for rejected leaves */
+    color: white;
+}
+
+.leave-card.on-leave {
+    background-color: #ffc107; /* Yellow for on-leave status */
+}
+
+/* Task Card Colors */
+.task-card.in-progress {
+    background-color: #ffc107; /* Yellow for in-progress tasks */
+    color: black;
+}
+
+.task-card.completed {
+    background-color: #28a745; /* Green for completed tasks */
+    color: white;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .leave-details,
+    .task-overview {
+        flex-direction: column;
+    }
+
+    .leave-card,
+    .task-card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}

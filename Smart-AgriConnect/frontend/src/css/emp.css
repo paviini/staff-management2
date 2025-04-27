@@ -1,0 +1,350 @@
+/* Color Palette */
+:root {
+    --primary-green: #3B7A57; 
+    --secondary-brown: #8B5E3C;
+    --light-green: #A7C957; 
+    --beige: #F5F5DC; 
+    --dark-brown-text: #4A3228; 
+  }
+  
+  /* General Layout Styling */
+  .dashboard {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  /* Employee List Styling */
+  h2 {
+    text-align: center;
+    color: var(--dark-brown-text); /* Dark Brown for headings */
+    margin-bottom: 20px;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding: 0;
+    width: 60%; /* Adjust width of employee list */
+    margin: auto; /* Center the list */
+  }
+  
+  /* Table Styling */
+  table {
+    width: 100%;
+    border-collapse: collapse; /* Remove gaps between table borders */
+    margin: auto; /* Center the table */
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+  }
+  
+  th {
+    background-color: var(--primary-green); /* Primary Green for header */
+    color: white;
+  }
+  
+  td {
+    background-color: var(--beige); /* Beige background for table rows */
+  }
+  
+  button {
+    background-color: var(--primary-green); /* Primary Green for buttons */
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: var(--light-green); /* Light Green for hover effect */
+  }
+  
+  button:active {
+    background-color: var(--secondary-brown); /* Secondary Brown for active state */
+  }
+  
+  /* Employee List Columns Styling */
+  .employee-details {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .employee-details div {
+    width: 30%; /* Each column takes 30% of the width */
+    text-align: center;
+  }
+  
+  .employee-details div h3 {
+    font-size: 18px;
+    color: var(--dark-brown-text); /* Dark Brown for column titles */
+  }
+  
+  .employee-details div p {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  /* Form Styling */
+  form {
+    background-color: var(--beige); /* Beige background for form */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  label {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--dark-brown-text); /* Dark Brown Text for labels */
+    margin-bottom: 8px;
+    display: block;
+  }
+  
+  input[type="text"],
+  input[type="number"],
+  input[type="date"] {
+    width: 95% !important;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+  }
+  
+  button[type="submit"] {
+    background-color: var(--primary-green); /* Primary Green for submit button */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: var(--light-green); /* Light Green for hover effect */
+  }
+  
+  button[type="submit"]:active {
+    background-color: var(--secondary-brown); /* Secondary Brown for active state */
+  }
+  
+  button[type="submit"]:focus {
+    outline: none;
+  }
+  
+  button[type="button"] {
+    background-color: var(--secondary-brown); /* Secondary Brown for cancel button */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="button"]:hover {
+    background-color: var(--light-green); /* Light Green for hover effect */
+  }
+  
+  /* Flex Layout for the Dashboard */
+  .dashboard {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Space between the two sections */
+  }
+  
+  .employee-list {
+    width: 60%;
+  }
+  
+  .employee-form {
+    width: 35%;
+    margin-top: 30px;
+  }
+  
+  /* Centering content inside employee list and form */
+  .employee-list, .employee-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .card-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .card {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card h3 {
+    font-size: 20px;
+  }
+  
+  .card p {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .leave-details, .task-overview {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+  }
+  
+  .edit-btn {
+    margin-right: 15px;
+  }
+
+  .custom-select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    appearance: none;          /* Removes default dropdown arrow */
+    -webkit-appearance: none;  /* For Safari */
+    -moz-appearance: none;     /* For Firefox */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140"><polygon points="0,0 140,0 70,80" fill="%238B4513"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px;
+}
+
+.custom-select:focus {
+    outline: none;
+    border-color: #4CAF50;   /* Green border on focus */
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
+}
+
+.custom-top-gap {
+  margin-top: 15px;
+}
+
+.custom-right-gap {
+  margin-right: 15px;
+}
+
+.center-container {
+  display: flex;
+  justify-content: center; /* Horizontal centering */
+  align-items: center;     /* Vertical centering */
+             
+}
+
+.centered-button {
+  display: block;
+  margin: 0 auto; /* Horizontally centers the button */
+  padding: 10px 20px; /* Adjust padding as necessary */
+  font-size: 16px; /* Adjust font size if needed */
+  background-color: #4CAF50; /* Green background */
+  color: white; /* White text */
+  border: none;
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer;
+}
+
+.centered-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+}
+
+.custom-top-gap {
+  margin-top: 15px; /* Adjust the value as needed */
+}
+
+/*Edit attendsnce record - present*/
+.custom-select {
+  width: 100%;         /* Full width for better responsiveness */
+  padding: 12px 16px;  /* Increased padding for larger size */
+  font-size: 1.1em;    /* Larger font for better readability */
+  border: 2px solid #ffffff;  /* Primary Green border */
+  border-radius: 6px;   /* Rounded corners */
+  background-color: #fcfcfc;  /* Beige background */
+  color: #111010;        /* Dark Brown text for contrast */
+  cursor: pointer;       /* Ensures pointer cursor for better UX */
+}
+
+.custom-select:focus {
+  outline: none;         /* Removes default focus outline */
+  border-color: #f8f8f8; /* Light Green for focus state */
+  box-shadow: 0 0 6px rgba(244, 244, 244, 0.5);  /* Soft glow effect */
+}
+
+/* Add new Task - status*/
+.custom-select-button {
+  width: 100%;          /* Full width for consistency */
+  padding: 10px 15px;   /* Same padding as your buttons */
+  font-size: 1.2em;     /* Same font size for uniformity */
+  background-color: #f8f9f8; /* Primary Green for button consistency */
+  color: rgb(7, 7, 7);         /* White text for readability */
+  border: none;         /* Removes default border */
+  border-radius: 5px;   /* Rounded corners for button style */
+  cursor: pointer;      /* Ensures clickable behavior */
+  transition: background-color 0.3s ease;
+}
+
+.custom-select-button:focus {
+  outline: none;
+  background-color: #f1f3ee; /* Light Green for focus state */
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.5); /* Subtle glow for focus */
+}
+
+.custom-select-button:hover {
+  background-color: #f1f3ee; /* Light Green hover effect */
+}
+
+
+
+.search-bar-container {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.pdf-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pdf-btn:hover {
+  background-color: #0056b3;
+}
+.details-card {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #f9f9f9;
+  width: 400px;
+}
